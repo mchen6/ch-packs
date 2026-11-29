@@ -35,7 +35,7 @@ two packs once. A release's pins describe each module from its own
 manifest (`modules.<package>`: the credentials its remotes declare, the
 modules it calls, the settings it marks `confirm`), written by the release
 step. The design is countinghouse's
-[module-level configuration and install](https://github.com/mchen6/countinghouse/blob/master/docs/superpowers/specs/2026-11-18-module-level-configuration-and-install-design.md).
+[module-level configuration and install](https://github.com/mchen6/countinghouse/blob/v8.0.0/docs/superpowers/specs/2026-11-18-module-level-configuration-and-install-design.md).
 
 ## Where each package lives
 

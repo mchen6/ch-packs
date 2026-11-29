@@ -8,7 +8,7 @@ builder who has not seen this conversation. The maintainer's decisions are marke
 
 > **Superseded in part (2026-11-18).** What this design says about a pack as
 > something that loads, is configured or holds a credential is replaced by
-> countinghouse's [module-level configuration and install design](https://github.com/mchen6/countinghouse/blob/master/docs/superpowers/specs/2026-11-18-module-level-configuration-and-install-design.md):
+> countinghouse's [module-level configuration and install design](https://github.com/mchen6/countinghouse/blob/v8.0.0/docs/superpowers/specs/2026-11-18-module-level-configuration-and-install-design.md):
 > a pack is an install list, a named list of related modules installed
 > together; after install, everything deals in modules, and all
 > configuration (settings, the credential, on or off) is the module's own.
