@@ -1,10 +1,11 @@
 # ch-packs
 
 The family repository of the countinghouse client packs: composite MCP tools
-for Claude Code, Cursor, VS Code, Codex and Claude Desktop, run on this
-machine by [countinghouse](https://github.com/mchen6/countinghouse). The
-first pack answers "why did CI fail?" from GitHub Actions logs, with a
-receipt of what was read and what was returned.
+for Claude Code, Cursor (now Grok Build), VS Code (Copilot), Copilot CLI and
+Codex, run on this machine by
+[countinghouse](https://github.com/mchen6/countinghouse). The first pack
+answers "why did CI fail?" from GitHub Actions logs, with a receipt of what
+was read and what was returned.
 
 ## What is here
 
